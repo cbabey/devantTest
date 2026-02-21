@@ -1,0 +1,9 @@
+[package]
+org = "chandimaa"
+name = "testshedule"
+version = "0.1.0"
+distribution = "2201.13.1"
+title = "testShedule"
+
+[build-options]
+sticky = true
